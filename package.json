@@ -23,7 +23,7 @@
 		"@lucide/svelte": "^1.88.0",
 		"@sveltejs/adapter-cloudflare": "^9.0.1",
 		"@sveltejs/enhanced-img": "^1.0.1",
-		"@sveltejs/kit": "^3.5.0",
+		"@sveltejs/kit": "^3.5.2",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@tailwindcss/vite": "4.3.5",
 		"@typescript-eslint/parser": "^8.74.0",
